@@ -1,1 +1,6 @@
 # summary-cybersecurity
+## rules
+1. add the files in the right folder
+2. this is for comparing summary's so first add your own before checking others
+3. please use markdown but others are fine
+4. if you want something to chase please contact dice goblin in discord
